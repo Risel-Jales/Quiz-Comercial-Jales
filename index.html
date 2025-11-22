@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Quiz Comercial — Liga Semanal</title>
+  <style>
+    :root{ --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#94a3b8; --accent:#22c55e; --error:#ef4444; --link:#60a5fa; }
+    body{background:var(--bg); color:var(--text); font-family:Inter,system-ui,Segoe UI,Arial; margin:0}
+    .wrap{max-width:980px; margin:0 auto; padding:24px}
+    .card{background:var(--card); border-radius:14px; padding:22px; box-shadow:0 8px 30px rgba(0,0,0,.25)}
+    h1{font-size:28px; margin:0 0 6px}
+    .subtitle{color:var(--muted); margin-bottom:12px}
+    .row{display:flex; gap:12px; flex-wrap:wrap}
+    .pill{border:1px solid #1f2937; padding:8px 12px; border-radius:999px; color:var(--muted)}
+    button{background:#1f2937; color:var(--text); border:1px solid #334155; padding:12px 16px; border-radius:10px; cursor:pointer}
+    button.primary{background:var(--accent); border-color:#16a34a; color:#06201a; font-weight:600}
+    button.secondary{background:#0b1220}
+    .question{font-size:18px; margin-bottom:8px}
+    .options{display:grid; gap:10px}
+    .option{background:#0b1220; border:1px solid #1f2937; border-radius:12px; padding:12px; text-align:left}
+    .option.correct{border-color:#22c55e; background:#072417}
+    .option.wrong{border-color:#ef4444; background:#2b0f12}
+    .meta{display:flex; justify-content:space-between; gap:8px; color:var(--muted); margin:8px 0 16px}
+    .progress{height:10px; border-radius:999px; background:#0b1220; overflow:hidden}
+    .bar{height:100%; background:linear-gradient(90deg,#34d399,#22c55e); width:0%}
+    .feedback{margin-top:10px; background:#0b1220; border:1px solid #334155; border-radius:12px; padding:12px}
+    .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    .kpi{background:#0b1220; border:1px solid #334155; border-radius:12px; padding:12px}
+    .tag{display:inline-block; background:#111827; border:1px solid #334155; color:#cbd5e1; border-radius:999px; padding:6px 10px; margin:4px 6px 0 0; font-size:13px}
+    .footer{color:var(--muted); font-size:13px; margin-top:16px}
+    .notice{color:#fbbf24; font-size:13px; margin-top:8px}
+    input, select{background:#0b1220; color:var(--text); border:1px solid #334155; border-radius:10px; padding:10px}
+    table{width:100%; border-collapse:collapse}
+    th, td{border-bottom:1px solid #1f2937; padding:8px; text-align:left}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card" id="screenLogin">
+    <h1>Quiz Comercial — Liga Semanal</h1>
+    <p class="subtitle">Treinamento de abordagem, prospecção, objeções e negociação. Base ética em Persuasão (Cialdini) e Leis do Poder (Greene).</p>
+    <div class="grid">
+      <div>
+        <label for="playerName"><b>Seu nome</b></label><br>
+        <input id="playerName" placeholder="Ex.: Wander" style="width:100%; margin-top:6px">
+        <div class="row" style="margin-top:12px">
+          <button class="primary" onclick="enter()">Entrar</button>
+          <button onclick="resetHistory()">Limpar histórico</button>
+        </div>
+        <div id="loginNotice" class="notice"></div>
+      </div>
+      <div>
+        <b>Regras rápidas</b>
+        <ul>
+          <li>Rodadas sem repetição até esgotar o banco.</li>
+          <li>Alternativas embaralhadas sempre.</li>
+          <li>Modo Prática (sem tempo) ou Desafio (30s por questão).</li>
+          <li>Pontuação entra na <b>Liga Semanal</b> por nome do jogador.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button onclick="showLeague()" class="secondary">Ver Liga Semanal</button>
+    </div>
+  </div>
+
+  <div class="card" id="screenStart" style="display:none">
+    <h2>Olá, <span id="who"></span>!</h2>
+    <div class="row">
+      <div class="pill">5 alternativas por questão</div>
+      <div class="pill">Sem repetição entre jogadas</div>
+      <div class="pill">Liga Semanal com ranking</div>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <div>
+        <h3>Modo Prática</h3>
+        <p class="subtitle">Sem tempo; ideal para estudo e discussão.</p>
+        <button class="primary" onclick="startGame('practice')">Iniciar Prática</button>
+      </div>
+      <div>
+        <h3>Modo Desafio</h3>
+        <p class="subtitle">30s por questão; bônus por rapidez e série.</p>
+        <button class="secondary" onclick="startGame('challenge')">Iniciar Desafio</button>
+      </div>
+    </div>
+    <div id="startNotice" class="notice"></div>
+    <div class="footer">Dica: faça role‑plays após cada rodada com casos reais do pipeline.</div>
+  </div>
+
+  <div class="card" id="screenQuiz" style="display:none">
+    <div class="meta">
+      <div>Jogador: <b id="playerLabel"></b></div>
+      <div>Questão <span id="qIndex">1</span>/<span id="qTotal">—</span> • Trilha: <b id="qTrack"></b></div>
+      <div>Tempo: <span id="qTimer">—</span></div>
+      <div>Pontos: <b id="qScore">0</b></div>
+    </div>
+    <div class="progress"><div class="bar" id="qBar"></div></div>
+    <div class="question" id="qText"></div>
+    <div class="options" id="qOptions"></div>
+    <div class="feedback" id="qFeedback" style="display:none"></div>
+    <div class="row" style="margin-top:12px">
+      <button onclick="nextQuestion()" id="btnNext" disabled>Próxima</button>
+      <button onclick="endGame()" class="secondary">Encerrar</button>
+    </div>
+  </div>
+
+  <div class="card" id="screenEnd" style="display:none">
+    <h2>Resultado da Rodada</h2>
+    <div class="grid">
+      <div class="kpi">
+        <div>Total de questões: <b id="endTotal"></b></div>
+        <div>Acertos: <b id="endCorrect"></b></div>
+        <div>Pontuação: <b id="endScore"></b></div>
+        <div>Maior série: <b id="endStreak"></b></div>
+      </div>
+      <div class="kpi" id="endAdvice">
+        <b>Sugestões de melhoria</b>
+        <div id="adviceText" class="subtitle"></div>
+      </div>
+    </div>
+    <h3 style="margin-top:14px">Domínio por princípio</h3>
+    <div id="principleBreakdown"></div>
+    <h3 style="margin-top:14px">Domínio por trilha</h3>
+    <div id="trackBreakdown"></div>
+    <div class="row" style="margin-top:16px">
+      <button class="primary" onclick="restart()">Jogar novamente</button>
+      <button class="secondary" onclick="saveResult()">Salvar resultado</button>
+    </div>
+  </div>
+
+  <div class="card" id="screenLeague" style="display:none">
+    <h2>Liga Semanal</h2>
+    <div class="row">
+      <button onclick="closeLeague()" class="secondary">Voltar</button>
+      <button onclick="resetLeague()">Zerar liga desta semana</button>
+    </div>
+    <p class="subtitle" id="leagueLabel"></p>
+    <table>
+      <thead><tr><th>Posição</th><th>Jogador</th><th>Pontos</th><th>Jogos</th><th>Melhor Série</th></tr></thead>
+      <tbody id="leagueBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const QUESTIONS_PER_ROUND = 12; // altere conforme necessário
+const LS_USED_KEY = "quizComercialUsed";   // IDs já jogados
+const LS_RESULTS_KEY = "quizComercialResults"; // histórico simples
+const LS_PLAYER_KEY = "quizComercialPlayer";   // nome do jogador
+
+// Liga semanal: chave por Ano-Week
+function isoWeekKey(){
+  const d = new Date();
+  const target = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  const dayNum = target.getUTCDay() || 7;
+  target.setUTCDate(target.getUTCDate() + 4 - dayNum);
+  const yearStart = new Date(Date.UTC(target.getUTCFullYear(),0,1));
+  const weekNo = Math.ceil((((target - yearStart) / 86400000) + 1) / 7);
+  return `${target.getUTCFullYear()}-W${String(weekNo).padStart(2,'0')}`;
+}
+const LS_LEAGUE_PREFIX = "quizComercialLeague-";
+function leagueKey(){ return LS_LEAGUE_PREFIX + isoWeekKey(); }
+
+let BANK = []; // carregado do questions.json
+let STATE = { mode:"practice", idx:0, order:[], score:0, streak:0, bestStreak:0, answered:false, timer:null, timeLeft:0, totals:{}, corrects:{}, currentCorrectIndex:null, player:"" };
+
+function shuffle(arr){ return arr.map(v=>({v, r:Math.random()})).sort((a,b)=>a.r-b.r).map(x=>x.v); }
+function formatSecs(s){ return s.toString().padStart(2,"0"); }
+
+async function enter(){
+  const name = document.getElementById('playerName').value.trim();
+  if(!name){ document.getElementById('loginNotice').textContent = 'Informe seu nome para entrar.'; return; }
+  localStorage.setItem(LS_PLAYER_KEY, name);
+  STATE.player = name;
+  document.getElementById('screenLogin').style.display = 'none';
+  document.getElementById('screenStart').style.display = 'block';
+  document.getElementById('who').textContent = name;
+  try{
+    const res = await fetch('questions.json');
+    BANK = await res.json();
+  }catch(e){
+    document.getElementById('startNotice').textContent = 'Não foi possível carregar questions.json via arquivo. Se estiver abrindo direto no navegador, use um servidor local (python -m http.server) para permitir o carregamento.';
+  }
+}
+
+function startGame(mode){
+  STATE.mode = mode; STATE.idx = 0; STATE.score = 0; STATE.streak = 0; STATE.bestStreak = 0; STATE.totals = {}; STATE.corrects = {}; STATE.answered=false;
+  document.getElementById('screenStart').style.display='none';
+  document.getElementById('screenEnd').style.display='none';
+  document.getElementById('screenQuiz').style.display='block';
+  document.getElementById('playerLabel').textContent = STATE.player;
+
+  const used = getUsedSet();
+  let available = BANK.filter(q=>!used.has(q.id));
+  let cycled = false;
+  if(available.length < QUESTIONS_PER_ROUND){
+    // reinicia ciclo
+    localStorage.removeItem(LS_USED_KEY);
+    available = [...BANK];
+    cycled = true;
+  }
+  STATE.order = shuffle(available).slice(0, Math.min(QUESTIONS_PER_ROUND, available.length));
+  document.getElementById('qTotal').textContent = STATE.order.length;
+  document.getElementById('startNotice').textContent = cycled? 'Novo ciclo iniciado: o banco foi reiniciado.' : '';
+  renderQuestion();
+}
+
+function renderQuestion(){
+  const q = STATE.order[STATE.idx];
+  document.getElementById('qIndex').textContent = STATE.idx+1;
+  document.getElementById('qTrack').textContent = q.track;
+  document.getElementById('qText').textContent = q.text;
+  document.getElementById('qScore').textContent = STATE.score;
+  document.getElementById('qBar').style.width = Math.round((STATE.idx/STATE.order.length)*100)+"%";
+  document.getElementById('qFeedback').style.display='none';
+  document.getElementById('btnNext').disabled = true;
+  STATE.answered=false;
+
+  const pairs = q.options.map((opt, idx)=>({opt, idx}));
+  const shuffledPairs = shuffle(pairs);
+  STATE.currentCorrectIndex = shuffledPairs.findIndex(p=>p.idx===q.correctIndex);
+
+  const optWrap = document.getElementById('qOptions'); optWrap.innerHTML='';
+  shuffledPairs.forEach((p,i)=>{
+    const btn = document.createElement('button'); btn.className='option'; btn.innerHTML = `<b>${String.fromCharCode(65+i)}.</b> ${p.opt}`; btn.onclick = ()=>handleAnswer(i); optWrap.appendChild(btn);
+  });
+
+  if(STATE.mode==='challenge'){
+    STATE.timeLeft = 30; document.getElementById('qTimer').textContent = STATE.timeLeft+'s';
+    clearInterval(STATE.timer);
+    STATE.timer = setInterval(()=>{ STATE.timeLeft--; document.getElementById('qTimer').textContent = STATE.timeLeft+'s'; if(STATE.timeLeft<=0){ clearInterval(STATE.timer); autoFail(); } },1000);
+  } else { clearInterval(STATE.timer); document.getElementById('qTimer').textContent='—'; }
+
+  STATE.totals[q.principle] = (STATE.totals[q.principle]||0)+1;
+  STATE.totals[q.track] = (STATE.totals[q.track]||0)+1;
+}
+
+function handleAnswer(i){
+  if(STATE.answered) return; STATE.answered=true; const q = STATE.order[STATE.idx];
+  const buttons = [...document.querySelectorAll('.option')]; buttons.forEach(b=>b.disabled=true); clearInterval(STATE.timer);
+
+  const correct = (i===STATE.currentCorrectIndex); buttons[STATE.currentCorrectIndex].classList.add('correct');
+  if(!correct){ buttons[i].classList.add('wrong'); STATE.streak=0; }
+  else{ STATE.streak++; STATE.bestStreak = Math.max(STATE.bestStreak, STATE.streak);
+        let base=100, bonus=(STATE.mode==='challenge')? Math.max(0, STATE.timeLeft*3):0, streakBonus=(STATE.streak>1)? STATE.streak*10:0; STATE.score += base+bonus+streakBonus;
+        STATE.corrects[q.principle]=(STATE.corrects[q.principle]||0)+1; STATE.corrects[q.track]=(STATE.corrects[q.track]||0)+1;
+      }
+
+  const fb=document.getElementById('qFeedback'); fb.style.display='block'; fb.innerHTML = `<div><b>Princípio:</b> ${q.principle==='Influence'?'Persuasão (Cialdini)':'Poder (Greene)'} • <span class='tag'>${q.tags.join('</span><span class=\'tag\'>')}</span></div><div style='margin-top:6px'>${q.explanation}</div><div style='margin-top:6px; color:#94a3b8'>Uso ético: transparência, benefício mútuo e evidência.</div>`;
+  document.getElementById('qScore').textContent = STATE.score; document.getElementById('btnNext').disabled=false;
+}
+
+function autoFail(){ const buttons=[...document.querySelectorAll('.option')]; buttons.forEach(b=>b.disabled=true); buttons[STATE.currentCorrectIndex].classList.add('correct'); STATE.streak=0; const q=STATE.order[STATE.idx]; const fb=document.getElementById('qFeedback'); fb.style.display='block'; fb.innerHTML = `<div style='color:#ef4444'><b>Tempo esgotado.</b></div><div>${q.explanation}</div>`; document.getElementById('btnNext').disabled=false; }
+function nextQuestion(){ if(STATE.idx < STATE.order.length-1){ STATE.idx++; renderQuestion(); } else { endGame(); } }
+
+function endGame(){ clearInterval(STATE.timer); document.getElementById('screenQuiz').style.display='none'; document.getElementById('screenEnd').style.display='block'; const total=STATE.order.length; const correct=Object.values(STATE.corrects).reduce((a,b)=>a+b,0); document.getElementById('endTotal').textContent=total; document.getElementById('endCorrect').textContent=correct||0; document.getElementById('endScore').textContent=STATE.score; document.getElementById('endStreak').textContent=STATE.bestStreak;
+  const pb=document.getElementById('principleBreakdown'); const tb=document.getElementById('trackBreakdown'); pb.innerHTML=''; tb.innerHTML=''; ['Influence','Power'].forEach(p=>{ const t=STATE.totals[p]||0, c=STATE.corrects[p]||0; const el=document.createElement('div'); el.innerHTML = `<span class='tag'>${p}</span> • Acertos: <b>${c}/${t}</b>`; pb.appendChild(el); }); ['Abordagem','Prospecção','Objeções','Negociação'].forEach(tr=>{ const t=STATE.totals[tr]||0, c=STATE.corrects[tr]||0; const el=document.createElement('div'); el.innerHTML=`<span class='tag'>${tr}</span> • Acertos: <b>${c}/${t}</b>`; tb.appendChild(el); });
+  // conselhos
+  const advice=[]; if((STATE.corrects['Objeções']||0)/(STATE.totals['Objeções']||1) < 0.6){ advice.push('Reforce reenquadramento de valor e pilotos comparativos (Lei 9).'); }
+  if((STATE.corrects['Prospecção']||0)/(STATE.totals['Prospecção']||1) < 0.6){ advice.push('Aprimore credenciais verificáveis e casos do mesmo nicho para Autoridade/Prova Social.'); }
+  if((STATE.corrects['Influence']||0)/(STATE.totals['Influence']||1) < 0.6){ advice.push('Estude Reciprocidade e Consistência com micro‑compromissos.'); }
+  if((STATE.corrects['Power']||0)/(STATE.totals['Power']||1) < 0.6){ advice.push('Revise Leis 6, 9, 13, 32 e 35 com foco em atenção, ação, interesse e timing.'); }
+  document.getElementById('adviceText').textContent = advice.length? advice.join(' ') : 'Ótimo domínio! Próximo passo: role‑plays com casos reais e métricas de ROI.';
+  // marcar usados
+  addUsed(STATE.order.map(q=>q.id));
+  // liga: registrar
+  updateLeague(STATE.player, STATE.score, STATE.bestStreak);
+}
+
+function restart(){ document.getElementById('screenEnd').style.display='none'; document.getElementById('screenStart').style.display='block'; }
+function saveResult(){ const payload={date:new Date().toISOString(), player:STATE.player, score:STATE.score, bestStreak:STATE.bestStreak}; const prev=JSON.parse(localStorage.getItem(LS_RESULTS_KEY)||'[]'); prev.push(payload); localStorage.setItem(LS_RESULTS_KEY, JSON.stringify(prev)); alert('Resultado salvo!'); }
+
+// Histórico de IDs usados
+function getUsedSet(){ try{ const raw=localStorage.getItem(LS_USED_KEY); const ids=raw? JSON.parse(raw):[]; return new Set(ids); }catch(e){ return new Set(); } }
+function addUsed(ids){ const set=getUsedSet(); ids.forEach(id=>set.add(id)); localStorage.setItem(LS_USED_KEY, JSON.stringify([...set])); }
+function resetHistory(){ localStorage.removeItem(LS_USED_KEY); document.getElementById('loginNotice').textContent = 'Histórico apagado. Próxima rodada terá novo embaralhamento.'; }
+
+// Liga semanal
+function getLeague(){ const key=leagueKey(); const raw=localStorage.getItem(key); return raw? JSON.parse(raw): {}; }
+function setLeague(data){ localStorage.setItem(leagueKey(), JSON.stringify(data)); }
+function updateLeague(player, score, bestStreak){ const league=getLeague(); if(!league[player]) league[player] = {points:0, games:0, best:0}; league[player].points += score; league[player].games += 1; league[player].best = Math.max(league[player].best, bestStreak); setLeague(league); }
+function showLeague(){ document.getElementById('screenLogin').style.display='none'; document.getElementById('screenStart').style.display='none'; document.getElementById('screenQuiz').style.display='none'; document.getElementById('screenEnd').style.display='none'; document.getElementById('screenLeague').style.display='block'; document.getElementById('leagueLabel').textContent = `Semana: ${isoWeekKey()}`; const league=getLeague(); const rows=Object.entries(league).map(([name,stats])=>({name, ...stats})).sort((a,b)=> b.points - a.points); const body=document.getElementById('leagueBody'); body.innerHTML=''; rows.forEach((r,idx)=>{ const tr=document.createElement('tr'); tr.innerHTML = `<td>${idx+1}</td><td>${r.name}</td><td>${r.points}</td><td>${r.games}</td><td>${r.best}</td>`; body.appendChild(tr); }); }
+function closeLeague(){ document.getElementById('screenLeague').style.display='none'; document.getElementById('screenLogin').style.display='block'; }
+function resetLeague(){ setLeague({}); showLeague(); }
+
+// auto-load player name
+(function(){ const name=localStorage.getItem(LS_PLAYER_KEY); if(name){ document.getElementById('playerName').value = name; } })();
+</script>
+</body>
+</html>

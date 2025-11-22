@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "A01",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Liking",
+      "Rapport"
+    ],
+    "text": "Ao abordar um comprador pela primeira vez, qual abertura gera conexão sem parecer um pitch?",
+    "options": [
+      "Resumo de 2 minutos sobre a empresa.",
+      "Perguntar diretamente pelo orçamento disponível.",
+      "Referência a um ponto em comum genuíno + pergunta sobre a rotina dele.",
+      "Listar diferenciais do produto.",
+      "Oferecer desconto imediato."
+    ],
+    "correctIndex": 2,
+    "explanation": "Afinidade funciona quando é autêntica. Comece por interesses em comum e curiosidade sincera antes de apresentar a solução."
+  },
+  {
+    "id": "A02",
+    "track": "Abordagem",
+    "principle": "Power",
+    "tags": [
+      "Law6 Attention",
+      "Assunto"
+    ],
+    "text": "Em um e-mail frio, qual assunto aumenta a taxa de abertura sem apelos vazios?",
+    "options": [
+      "LEIA AGORA!!!",
+      "Comparação direta e agressiva com concorrentes.",
+      "Dado do setor + benefício mensurável (ex.: 'reduzir custo por litro em 8%').",
+      "Promessa de 'revolução garantida'.",
+      "Assunto com 10 palavras e 3 emojis."
+    ],
+    "correctIndex": 2,
+    "explanation": "Lei 6 — Corteje a atenção: relevância específica e quantificada conquista abertura sem sensacionalismo."
+  },
+  {
+    "id": "A03",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Credibility"
+    ],
+    "text": "Como sinalizar autoridade logo na abertura sem soar arrogante?",
+    "options": [
+      "Dizer que somos líderes absolutos.",
+      "Citar prêmios vagos.",
+      "Contextualizar certificações/ANP e resultados auditados ligados ao problema do cliente.",
+      "Criticar concorrentes pelo nome.",
+      "Evitar falar de credenciais."
+    ],
+    "correctIndex": 2,
+    "explanation": "Autoridade legítima vem de evidências verificáveis e relevantes para o problema do cliente (compliance ANP, métricas auditadas)."
+  },
+  {
+    "id": "A04",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Framing",
+      "Discovery"
+    ],
+    "text": "Qual abertura de call evita 'pitch precoce' e aumenta relevância?",
+    "options": [
+      "Apresentação longa da empresa.",
+      "Checklist de descoberta adaptado ao segmento do cliente.",
+      "Pergunta genérica sobre 'desafios'.",
+      "Explicar todos os módulos do produto.",
+      "Falar de promoções do mês."
+    ],
+    "correctIndex": 1,
+    "explanation": "Comece pela descoberta contextualizada ao setor para mapear prioridades e encaixar valor com precisão."
+  },
+  {
+    "id": "A05",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "GiveFirst"
+    ],
+    "text": "Qual ação inicial ativa reciprocidade sem parecer 'cobrança'?",
+    "options": [
+      "Enviar contrato padrão.",
+      "Oferecer um diagnóstico rápido gratuito com relatório prático.",
+      "Solicitar apresentação de 60 minutos.",
+      "Pedir indicação de terceiros.",
+      "Condicionar conversa a uma contrapartida."
+    ],
+    "correctIndex": 1,
+    "explanation": "Entregue valor útil primeiro (diagnóstico) sem pedir nada em troca; isso abre a porta para próximos passos."
+  },
+  {
+    "id": "A06",
+    "track": "Abordagem",
+    "principle": "Power",
+    "tags": [
+      "Law1 Status",
+      "Stakeholder"
+    ],
+    "text": "Como evitar 'ofuscar o mestre' (Lei 1) ao falar com um influenciador interno?",
+    "options": [
+      "Minimizar a importância dele para acelerar.",
+      "Passar por cima e falar com o diretor.",
+      "Reconhecer o protagonismo e oferecer materiais que o façam brilhar no comitê.",
+      "Prometer acesso direto ao CEO.",
+      "Ignorar a hierarquia."
+    ],
+    "correctIndex": 2,
+    "explanation": "Fortaleça o status do interlocutor. Ajude-o a liderar internamente com evidências e materiais que elevem sua imagem."
+  },
+  {
+    "id": "A07",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "SocialProof",
+      "Segmento"
+    ],
+    "text": "Qual prova social tem maior impacto na abertura da conversa?",
+    "options": [
+      "Lista de marcas famosas sem relação ao segmento.",
+      "Case do mesmo nicho com métricas comparáveis.",
+      "Prêmio genérico.",
+      "Depoimento sem contexto.",
+      "Evitar qualquer caso para 'não parecer venda'."
+    ],
+    "correctIndex": 1,
+    "explanation": "Especificidade vence: use casos do mesmo nicho com métricas relevantes para criar credibilidade."
+  },
+  {
+    "id": "A08",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Unity",
+      "Parceria"
+    ],
+    "text": "Como aplicar o princípio da Unidade (pertencimento) na abordagem?",
+    "options": [
+      "Falar que 'somos iguais'.",
+      "Citar participação em associação/cluster regional compartilhado com o cliente e objetivos comuns.",
+      "Comparar com concorrentes de outra região.",
+      "Usar gírias do setor sem contexto.",
+      "Prometer exclusividade sem base."
+    ],
+    "correctIndex": 1,
+    "explanation": "Pertencimento real surge de comunidades/associações que ambos integram e objetivos compartilhados."
+  },
+  {
+    "id": "A09",
+    "track": "Abordagem",
+    "principle": "Power",
+    "tags": [
+      "Law6 Attention",
+      "Assunto"
+    ],
+    "text": "Qual formato de assunto funciona melhor em prospecção por e-mail?",
+    "options": [
+      "Frase longa com 20+ caracteres.",
+      "Pergunta curta + indicador operacional (ex.: 'Lead time de entrega em 48h?').",
+      "Emoji + CAPS.",
+      "Citação inspiradora.",
+      "Lista de features."
+    ],
+    "correctIndex": 1,
+    "explanation": "Assuntos curtos baseados em uma pergunta operacional relevante aumentam curiosidade sem exageros."
+  },
+  {
+    "id": "A10",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Technical"
+    ],
+    "text": "Em mercados regulados (ANP), qual referência técnica na abertura passa confiança?",
+    "options": [
+      "Dizer que 'seguimos todas as leis'.",
+      "Mencionar processos de rastreabilidade, laudos e auditorias vinculados ao lote/entrega.",
+      "Prometer 'compliance total' sem detalhes.",
+      "Enviar manual interno.",
+      "Evitar falar de regulação para não 'assustar'."
+    ],
+    "correctIndex": 1,
+    "explanation": "Autoridade técnica se prova com processos e evidências concretas de conformidade e qualidade."
+  },
+  {
+    "id": "A11",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Commitment",
+      "Micro-yes"
+    ],
+    "text": "Antes de pedir reunião, qual micro‑compromisso aumenta engajamento?",
+    "options": [
+      "Solicitar acesso a dados internos.",
+      "Enviar demo de 40 minutos não solicitada.",
+      "Perguntar se pode responder a 3 perguntas diagnósticas por e-mail.",
+      "Cobrar uma taxa simbólica.",
+      "Pedir indicação de outro contato."
+    ],
+    "correctIndex": 2,
+    "explanation": "Baixo atrito + relevância ativa Consistência: quem se engaja em pequenos passos tende a prosseguir."
+  },
+  {
+    "id": "A12",
+    "track": "Abordagem",
+    "principle": "Power",
+    "tags": [
+      "Law13 Self-interest",
+      "CTA"
+    ],
+    "text": "Qual CTA inicial apela ao interesse próprio do interlocutor sem pressão?",
+    "options": [
+      "Quero te mostrar nossa solução.",
+      "Preciso bater minha meta.",
+      "Em 15 min você avalia se reduz custo logístico em X%.",
+      "Apenas confirmo seus dados.",
+      "Vamos fechar hoje?"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conecte o convite a um ganho objetivo e mensurável para o interlocutor."
+  },
+  {
+    "id": "A13",
+    "track": "Abordagem",
+    "principle": "Influence",
+    "tags": [
+      "Scarcity",
+      "Ethics"
+    ],
+    "text": "Como comunicar escassez de agenda de forma ética na abordagem?",
+    "options": [
+      "Dizer que 'só hoje' sem base.",
+      "Criar escassez falsa.",
+      "Explicar janelas reais de atendimento e critérios de prioridade.",
+      "Evitar qualquer menção.",
+      "Aumentar preço se não responder em 1h."
+    ],
+    "correctIndex": 2,
+    "explanation": "Escassez ética requer limites reais e transparência; pressão artificial destrói confiança."
+  },
+  {
+    "id": "A14",
+    "track": "Abordagem",
+    "principle": "Power",
+    "tags": [
+      "Law45 Change",
+      "Gestão"
+    ],
+    "text": "Ao propor mudanças no abastecimento, como evitar resistência inicial?",
+    "options": [
+      "Anunciar transformação total imediata.",
+      "Criticar processos atuais do cliente.",
+      "Preconizar melhorias graduais e compatíveis com práticas existentes.",
+      "Ignorar preocupações operacionais.",
+      "Exigir exclusividade já na primeira conversa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Lei 45 — Pregue a mudança, mas reforme gradualmente: encaixe a proposta na cultura e prática vigente."
+  },
+  {
+    "id": "P01",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "SocialProof",
+      "Segmento"
+    ],
+    "text": "Em outbound para distribuidoras, qual prova social é mais eficaz?",
+    "options": [
+      "Logo de cliente nacional sem relação com combustível.",
+      "Estudo de caso do mesmo estado com redução documentada de quebra logística.",
+      "Depoimento genérico.",
+      "Prêmio de marketing.",
+      "Vídeo com atores."
+    ],
+    "correctIndex": 1,
+    "explanation": "Use casos do mesmo contexto geográfico/regulatório com métricas comparáveis."
+  },
+  {
+    "id": "P02",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Compliance"
+    ],
+    "text": "Qual evidência fortalece autoridade em landing page de prospecção?",
+    "options": [
+      "Selo sem origem.",
+      "Links para laudos e rastreabilidade do lote + certificações reconhecidas.",
+      "Frases de efeito.",
+      "Logo carrossel aleatório.",
+      "Depoimentos anônimos."
+    ],
+    "correctIndex": 1,
+    "explanation": "Autoridade = evidência verificável e relevante (laudos, certificações)."
+  },
+  {
+    "id": "P03",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Commitment",
+      "Survey"
+    ],
+    "text": "Como usar micro‑compromissos em campanhas?",
+    "options": [
+      "Formulário longo com 30 perguntas.",
+      "Quiz diagnóstico de 3-5 itens com retorno imediato e útil.",
+      "Solicitar reunião de 1h.",
+      "Pedir documentos internos.",
+      "Cobrar pelo material."
+    ],
+    "correctIndex": 1,
+    "explanation": "Pequenos compromissos com valor imediato aumentam conversão e continuidade."
+  },
+  {
+    "id": "P04",
+    "track": "Prospecção",
+    "principle": "Power",
+    "tags": [
+      "Law6 Attention",
+      "Ads"
+    ],
+    "text": "Em anúncios, qual gancho chama atenção sem exagero?",
+    "options": [
+      "Promessa impossível.",
+      "Ataque a concorrentes.",
+      "Dado operacional (SLA médio, lead time, variação de preço protegida) com fonte.",
+      "Lista de funcionalidades.",
+      "Frases motivacionais."
+    ],
+    "correctIndex": 2,
+    "explanation": "Use métricas operacionais e fontes; atenção baseada em credibilidade é mais sustentável."
+  },
+  {
+    "id": "P05",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Liking",
+      "Personalização"
+    ],
+    "text": "Qual personalização em e-mail frio tende a gerar resposta?",
+    "options": [
+      "Assunto com o primeiro nome + emojis.",
+      "Citar conteúdo recente do prospect (ex.: entrevista) e conectar ao valor proposto.",
+      "Mandar material padrão.",
+      "Perguntar pelo budget.",
+      "Enviar proposta completa."
+    ],
+    "correctIndex": 1,
+    "explanation": "Personalização baseada em observação real demonstra preparo e respeito pelo tempo do destinatário."
+  },
+  {
+    "id": "P06",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Tech"
+    ],
+    "text": "Em prospecção técnica, o que comunica autoridade ao falar de qualidade do combustível?",
+    "options": [
+      "Dizer que 'é de alta qualidade'.",
+      "Especificar parâmetros, métodos de teste e resultados por lote.",
+      "Usar jargões.",
+      "Comparar sem dados.",
+      "Evitar detalhes técnicos."
+    ],
+    "correctIndex": 1,
+    "explanation": "Autoridade técnica exige especificações, método e resultado verificável por lote."
+  },
+  {
+    "id": "P07",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "SocialProof",
+      "Regional"
+    ],
+    "text": "Para prospects regionais, qual prova social aumenta confiança?",
+    "options": [
+      "Cases globais sem relação.",
+      "Depoimentos de empresas locais com métricas operacionais.",
+      "Lista de prêmios.",
+      "Reportagem antiga.",
+      "Vídeo institucional."
+    ],
+    "correctIndex": 1,
+    "explanation": "Proximidade geográfica e métricas operacionais concretas aumentam relevância e confiança."
+  },
+  {
+    "id": "P08",
+    "track": "Prospecção",
+    "principle": "Power",
+    "tags": [
+      "Law9 Actions",
+      "Pilot"
+    ],
+    "text": "Em leads frios que pedem 'mais informações', qual próximo passo mais efetivo?",
+    "options": [
+      "Enviar PDF extenso.",
+      "Agendar call para debate teórico.",
+      "Propor um piloto limitado com métrica objetiva (ex.: variação de densidade/entrega).",
+      "Aguardar resposta.",
+      "Comparar com concorrentes."
+    ],
+    "correctIndex": 2,
+    "explanation": "Vença por ações (Lei 9): um piloto com métrica clara supera discussões abstratas."
+  },
+  {
+    "id": "P09",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "Material"
+    ],
+    "text": "Qual material de valor 'give first' faz sentido na prospecção?",
+    "options": [
+      "Tabela de preços sem contexto.",
+      "Planilha de cálculo de frete e custo por litro, pronta para uso.",
+      "Pitch comercial.",
+      "Contrato padrão.",
+      "Apresentação longa."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ofereça um recurso prático que ajuda o prospect imediatamente; isso ativa reciprocidade genuína."
+  },
+  {
+    "id": "P10",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Scarcity",
+      "Agenda"
+    ],
+    "text": "Como comunicar disponibilidade limitada de visitas técnicas?",
+    "options": [
+      "Dizer que 'acaba hoje' sem base.",
+      "Evitar mencionar limites.",
+      "Indicar janelas reais por rota e prioridade baseada em urgência/região.",
+      "Ameaçar aumento de preço.",
+      "Prometer atendimento fora da capacidade."
+    ],
+    "correctIndex": 2,
+    "explanation": "Transparência sobre janelas e critérios cria confiança e evita frustração operacional."
+  },
+  {
+    "id": "P11",
+    "track": "Prospecção",
+    "principle": "Power",
+    "tags": [
+      "Law13 Self-interest",
+      "CTA"
+    ],
+    "text": "Qual CTA de campanha apela ao interesse próprio do decisor?",
+    "options": [
+      "'Ajude-nos a bater a meta'.",
+      "'Conheça nossa história'.",
+      "'Em 20 min você verifica redução de ruptura e ganho de SLA'.",
+      "'Veja nossas features'.",
+      "'Vamos fechar hoje?'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conecte o convite a benefícios imediatos e verificáveis do decisor."
+  },
+  {
+    "id": "P12",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Unity",
+      "Comunidade"
+    ],
+    "text": "Em eventos setoriais, como ativar Unidade sem soar oportunista?",
+    "options": [
+      "Usar camisetas com logo grande.",
+      "Dizer que 'somos parte da mesma família'.",
+      "Referir-se a objetivos da associação e convidar para colaborar em benchmark de rota/entrega.",
+      "Comparar empresas rivais.",
+      "Prometer descontos a membros."
+    ],
+    "correctIndex": 2,
+    "explanation": "Unidade nasce de objetivos compartilhados e colaboração concreta (benchmark, dados)."
+  },
+  {
+    "id": "P13",
+    "track": "Prospecção",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Proof"
+    ],
+    "text": "Qual elemento melhora conversão em formulário de captação?",
+    "options": [
+      "Campo longo de descrição.",
+      "Link para estudo de caso com ROI auditado e metodologia.",
+      "Banner genérico.",
+      "Vídeo emotivo.",
+      "Chatbot com frases padrão."
+    ],
+    "correctIndex": 1,
+    "explanation": "Prove valor com estudo de caso auditado e método claro; reduz fricção e aumenta confiança."
+  },
+  {
+    "id": "P14",
+    "track": "Prospecção",
+    "principle": "Power",
+    "tags": [
+      "Law34 Royalty",
+      "Posicionamento"
+    ],
+    "text": "Como posicionar a marca sem depender de comparação direta?",
+    "options": [
+      "Atacar concorrentes constantemente.",
+      "Focar em status e padrão operacional elevado (pontualidade, rastreio, segurança).",
+      "Usar slogans vazios.",
+      "Evitar posicionamento.",
+      "Prometer ser 'o mais barato' sempre."
+    ],
+    "correctIndex": 1,
+    "explanation": "Lei 34 — Seja régio ao seu modo: posicione-se por padrão elevado e consistência operacional."
+  },
+  {
+    "id": "O01",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Value",
+      "Reframing"
+    ],
+    "text": "Resposta eficaz a 'está caro' deve:",
+    "options": [
+      "Comparar com concorrente mais caro.",
+      "Conceder desconto imediato.",
+      "Reenquadrar no custo do problema + ROI de caso similar com dados.",
+      "Repetir que 'somos premium'.",
+      "Encerrar a conversa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Enquadre preço no contexto de impacto e ROI comprovável; evite defensividade e desconto precoce."
+  },
+  {
+    "id": "O02",
+    "track": "Objeções",
+    "principle": "Power",
+    "tags": [
+      "Law9 Actions",
+      "Pilot"
+    ],
+    "text": "'Já temos fornecedor' — qual ação supera argumento?",
+    "options": [
+      "Listar fraquezas do atual.",
+      "Debater por 1h.",
+      "Pilotar em escopo pequeno com métricas de performance objetivas.",
+      "Enviar catálogo.",
+      "Desistir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Vença por ações: piloto controlado com critérios de comparação claros."
+  },
+  {
+    "id": "O03",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "Follow-up"
+    ],
+    "text": "Após diagnóstico gratuito, qual follow-up preserva reciprocidade?",
+    "options": [
+      "Cobrar reunião em 24h.",
+      "Enviar contratos já preenchidos.",
+      "Agradecer e oferecer um recurso adicional prático (modelo de planilha).",
+      "Pedir indicação imediata.",
+      "Cobrar pelo tempo."
+    ],
+    "correctIndex": 2,
+    "explanation": "Reciprocidade genuína cresce com novo valor útil sem cobrança explícita."
+  },
+  {
+    "id": "O04",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Risk"
+    ],
+    "text": "Cliente teme risco regulatório. Qual resposta?",
+    "options": [
+      "Dizer que está tudo sob controle.",
+      "Citar leis genericamente.",
+      "Apresentar processos ANP, rastreabilidade e auditorias por lote/rota.",
+      "Apontar que ninguém foi multado.",
+      "Desviar do tema."
+    ],
+    "correctIndex": 2,
+    "explanation": "Reduza risco apresentando evidências de conformidade e controles específicos."
+  },
+  {
+    "id": "O05",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Consistency",
+      "Record"
+    ],
+    "text": "Cliente pede mudança de escopo sem alterar preço. Qual abordagem?",
+    "options": [
+      "Aceitar para fechar rápido.",
+      "Culpar o cliente.",
+      "Relembrar critérios acordados na descoberta e negociar trocas equivalentes.",
+      "Ignorar e seguir.",
+      "Aumentar preço sem justificativa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Consistência: amarre decisões aos critérios já aprovados e negocie trade-offs."
+  },
+  {
+    "id": "O06",
+    "track": "Objeções",
+    "principle": "Power",
+    "tags": [
+      "Law33 Levers",
+      "Investigação"
+    ],
+    "text": "Ao enfrentar objeção vaga ('não sei se agora'), qual técnica descobre a 'alavanca' real?",
+    "options": [
+      "Pressionar pelo fechamento.",
+      "Oferecer desconto genérico.",
+      "Perguntar por critérios e restrições reais (tempo, risco, autoridade, orçamento) e priorizar o mais crítico.",
+      "Mudar de assunto.",
+      "Enviar mais materiais."
+    ],
+    "correctIndex": 2,
+    "explanation": "Lei 33 — Descubra as alavancas: identifique o que realmente limita a decisão e trate diretamente."
+  },
+  {
+    "id": "O07",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "SocialProof",
+      "Relevância"
+    ],
+    "text": "Objeção: 'Não vi isso funcionar aqui'. Melhor resposta?",
+    "options": [
+      "Dizer que funciona em todo lugar.",
+      "Mostrar cases do mesmo tipo de operação com métricas comparáveis.",
+      "Citar prêmios.",
+      "Enviar vídeo publicitário.",
+      "Pedir confiança."
+    ],
+    "correctIndex": 1,
+    "explanation": "Prova social contextualizada reduz incerteza e mostra aplicabilidade real."
+  },
+  {
+    "id": "O08",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Scarcity",
+      "Planejamento"
+    ],
+    "text": "Como usar escassez sem pressionar indevidamente?",
+    "options": [
+      "Dizer que 'acaba hoje' sem base.",
+      "Ocultar limites.",
+      "Explicar janelas de implantação/rota com vagas limitadas e critérios claros.",
+      "Aumentar preço aleatoriamente.",
+      "Prometer capacidade superior à real."
+    ],
+    "correctIndex": 2,
+    "explanation": "Escassez ética é baseada em capacidade real e critérios transparentes."
+  },
+  {
+    "id": "O09",
+    "track": "Objeções",
+    "principle": "Power",
+    "tags": [
+      "Law32 Vision",
+      "Futuro"
+    ],
+    "text": "Cliente: 'Não vejo diferencial'. O que ajuda?",
+    "options": [
+      "Listar mais features.",
+      "Atacar concorrentes.",
+      "Cocriar visão do 'depois' com marcos, ganhos e provas.",
+      "Pedir fé.",
+      "Encerrar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Construa narrativa de futuro desejável suportada por evidências e road map."
+  },
+  {
+    "id": "O10",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "Pilot"
+    ],
+    "text": "Objeção de risco financeiro: qual oferta ativa reciprocidade e reduz risco?",
+    "options": [
+      "Desconto sem contrapartida.",
+      "Garantia de devolução verbal.",
+      "Piloto pago simbólico com KPIs e cláusula objetiva de sucesso.",
+      "Aumentar prazo.",
+      "Evitar discussão."
+    ],
+    "correctIndex": 2,
+    "explanation": "Piloto com KPIs e critérios de êxito alinha expectativa e reduz risco percebido."
+  },
+  {
+    "id": "O11",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Quality"
+    ],
+    "text": "Objeção: 'qualidade do combustível'. Melhor resposta?",
+    "options": [
+      "Garantia verbal.",
+      "Comparação genérica.",
+      "Apresentar parâmetros de qualidade, laudos por lote e histórico de não conformidades (se houver).",
+      "Citar slogans.",
+      "Pedir confiança."
+    ],
+    "correctIndex": 2,
+    "explanation": "Qualidade se prova com dados, laudos e histórico de conformidade transparente."
+  },
+  {
+    "id": "O12",
+    "track": "Objeções",
+    "principle": "Power",
+    "tags": [
+      "Law6 Attention",
+      "Resumo"
+    ],
+    "text": "O cliente mostra impaciência. Como responder sem perder atenção?",
+    "options": [
+      "Apresentação longa.",
+      "Acelerar falando mais alto.",
+      "Resumo executivo com 3 pontos ligados ao ganho dele e convite para piloto.",
+      "Enviar PDF.",
+      "Botar pressão para decidir."
+    ],
+    "correctIndex": 2,
+    "explanation": "Retenha atenção com síntese orientada ao ganho do cliente e ação concreta."
+  },
+  {
+    "id": "O13",
+    "track": "Objeções",
+    "principle": "Influence",
+    "tags": [
+      "Consistency",
+      "Decision"
+    ],
+    "text": "Cliente muda critérios no meio do processo. O que fazer?",
+    "options": [
+      "Aceitar sem registrar.",
+      "Confrontar de forma agressiva.",
+      "Documentar mudanças, relembrar acordos e propor ajustes de escopo/preço proporcionais.",
+      "Ignorar e seguir.",
+      "Encerrar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Consistência + governança: registre e alinhe impactos antes de avançar."
+  },
+  {
+    "id": "O14",
+    "track": "Objeções",
+    "principle": "Power",
+    "tags": [
+      "Law35 Timing",
+      "Tempo"
+    ],
+    "text": "Quando o cliente diz 'volte daqui a 3 meses', qual resposta preserva momentum?",
+    "options": [
+      "Desistir.",
+      "Pressionar para fechar agora.",
+      "Agendar revisão com critério (evento, budget, safra) e combinar um mini‑marco até lá (dados, piloto curto).",
+      "Enviar material e sumir.",
+      "Mudar para outro contato sem alinhar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Controle o tempo: marque o próximo passo baseado em gatilho concreto e mantenha pequena ação em andamento."
+  },
+  {
+    "id": "N01",
+    "track": "Negociação",
+    "principle": "Power",
+    "tags": [
+      "Law13 Self-interest",
+      "CTA"
+    ],
+    "text": "Qual CTA para reunião de comitê maximiza interesse próprio do grupo?",
+    "options": [
+      "'Quero apresentar tudo'.",
+      "'Me ajude a bater a meta'.",
+      "'Em 25 min vocês verificam redução de ruptura e ganho de SLA com risco controlado'.",
+      "'Temos preço promocional'.",
+      "'Vamos fechar hoje?'"
+    ],
+    "correctIndex": 2,
+    "explanation": "Conecte o convite aos ganhos objetivos do comitê e demonstre controle de risco."
+  },
+  {
+    "id": "N02",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Consistency",
+      "Trade-offs"
+    ],
+    "text": "Como defender escopo diante de pedidos adicionais?",
+    "options": [
+      "Ceder para fechar rápido.",
+      "Ignorar e tocar.",
+      "Relembrar critérios definidos e negociar trocas equivalentes ou aditivos proporcionais.",
+      "Aumentar preço sem justificativa.",
+      "Culpar o cliente."
+    ],
+    "correctIndex": 2,
+    "explanation": "Consistência e governança protegem valor: registre e negocie trocas proporcionais."
+  },
+  {
+    "id": "N03",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "Concession"
+    ],
+    "text": "Qual concessão preserva valor e ativa reciprocidade?",
+    "options": [
+      "Desconto genérico.",
+      "Brinde sem utilidade.",
+      "Adicionar um treinamento operacional pós‑implantação.",
+      "Estender prazo gratuito sem critério.",
+      "Prometer suporte ilimitado."
+    ],
+    "correctIndex": 2,
+    "explanation": "Concessões úteis (treinamento) geram reciprocidade sem corroer preço."
+  },
+  {
+    "id": "N04",
+    "track": "Negociação",
+    "principle": "Power",
+    "tags": [
+      "Law9 Actions",
+      "Proof"
+    ],
+    "text": "Em disputa com concorrente, qual movimento é mais forte?",
+    "options": [
+      "Argumentar por e-mail.",
+      "Comparar features.",
+      "Pilotar simultaneamente com KPIs acordados e auditoria de resultados.",
+      "Propor desconto maior.",
+      "Postar nas redes."
+    ],
+    "correctIndex": 2,
+    "explanation": "Ação e evidência superam retórica; piloto auditado elimina dúvidas."
+  },
+  {
+    "id": "N05",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Docs"
+    ],
+    "text": "Qual documento fortalece fechamento com comitê?",
+    "options": [
+      "Apresentação comercial.",
+      "Carta de intenções sem métricas.",
+      "Proposta técnica com anexos de laudos, SLAs e plano de implantação.",
+      "E-mail informal.",
+      "Vídeo institucional."
+    ],
+    "correctIndex": 2,
+    "explanation": "Autoridade documental: proposta técnica completa com evidências e plano de execução."
+  },
+  {
+    "id": "N06",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Scarcity",
+      "Agenda"
+    ],
+    "text": "Como tratar escassez em cronograma de implantação?",
+    "options": [
+      "Forçar decisão com prazo falso.",
+      "Evitar mencionar limites.",
+      "Transparência sobre janelas de rota e capacidade, com prioridade por impacto/risco.",
+      "Ameaçar retirar a oferta.",
+      "Prometer capacidade ilimitada."
+    ],
+    "correctIndex": 2,
+    "explanation": "Escassez ética = capacidade real + critérios claros; orienta decisão sem pressão artificial."
+  },
+  {
+    "id": "N07",
+    "track": "Negociação",
+    "principle": "Power",
+    "tags": [
+      "Law32 Vision",
+      "Roadmap"
+    ],
+    "text": "Como criar visão de futuro que facilite aprovação?",
+    "options": [
+      "Mais slides de features.",
+      "Ataque a concorrências.",
+      "Roadmap com marcos, ganhos, responsáveis e métricas auditáveis.",
+      "Slogans inspiracionais.",
+      "Promessa genérica."
+    ],
+    "correctIndex": 2,
+    "explanation": "Visão concreta com marcos e métricas tangibiliza valor e reduz incerteza."
+  },
+  {
+    "id": "N08",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Liking",
+      "Colaboração"
+    ],
+    "text": "Durante a negociação, como manter clima cooperativo?",
+    "options": [
+      "Disputar cada detalhe.",
+      "Usar humor inadequado.",
+      "Reconhecer conquistas do time do cliente e co‑criar soluções.",
+      "Ignorar o time operacional.",
+      "Pressão constante."
+    ],
+    "correctIndex": 2,
+    "explanation": "Afinidade genuína e co‑criação reduzem atrito e constroem parceria."
+  },
+  {
+    "id": "N09",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Authority",
+      "Finance"
+    ],
+    "text": "Qual argumento financeiro é mais sólido para aprovação?",
+    "options": [
+      "Dizer que 'é barato'.",
+      "Mostrar gráfico sem fonte.",
+      "Apresentar TCO/ROI com premissas, sensibilidade e fontes.",
+      "Comparar por feeling.",
+      "Falar de preço apenas."
+    ],
+    "correctIndex": 2,
+    "explanation": "Autoridade financeira requer TCO/ROI com premissas claras e análise de sensibilidade."
+  },
+  {
+    "id": "N10",
+    "track": "Negociação",
+    "principle": "Power",
+    "tags": [
+      "Law6 Attention",
+      "Síntese"
+    ],
+    "text": "Em reunião de comitê, como sustentar atenção?",
+    "options": [
+      "Slides densos.",
+      "Falar rápido e alto.",
+      "Narrativa em três atos: problema, prova, plano — com dados objetivos.",
+      "Vídeo longo.",
+      "Listar features."
+    ],
+    "correctIndex": 2,
+    "explanation": "Síntese estruturada orientada a dados mantém atenção e clareza decisória."
+  },
+  {
+    "id": "N11",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Consistency",
+      "Governança"
+    ],
+    "text": "Cliente quer bônus sem alterar escopo. Qual resposta?",
+    "options": [
+      "Ceder.",
+      "Negar sem explicar.",
+      "Vincular bônus a contrapartidas documentadas (volume, prazo, piloto adicional).",
+      "Ignorar.",
+      "Reclamar."
+    ],
+    "correctIndex": 2,
+    "explanation": "Consistência + governança: contrapartidas claras preservam valor e justiça."
+  },
+  {
+    "id": "N12",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Reciprocity",
+      "Onboarding"
+    ],
+    "text": "Que oferta pós‑fechamento aumenta valor percebido sem reduzir preço?",
+    "options": [
+      "Brinde genérico.",
+      "Suporte ilimitado sem critério.",
+      "Sessão de onboarding para equipe operacional com indicadores de sucesso.",
+      "Desconto retroativo.",
+      "Aumento de prazo sem análise."
+    ],
+    "correctIndex": 2,
+    "explanation": "Concessão útil (onboarding com KPIs) gera reciprocidade e melhora adoção."
+  },
+  {
+    "id": "N13",
+    "track": "Negociação",
+    "principle": "Power",
+    "tags": [
+      "Law35 Timing",
+      "Fases"
+    ],
+    "text": "Como usar tempo a seu favor na aprovação?",
+    "options": [
+      "Procrastinar.",
+      "Pressionar sempre por urgência.",
+      "Dividir em fases com marcos e revisões pré‑agendadas.",
+      "Ignorar cronograma.",
+      "Mudar datas sem aviso."
+    ],
+    "correctIndex": 2,
+    "explanation": "Controle de tempo com fases e revisões dá segurança e acelera decisões."
+  },
+  {
+    "id": "N14",
+    "track": "Negociação",
+    "principle": "Influence",
+    "tags": [
+      "Unity",
+      "Parceria"
+    ],
+    "text": "Qual mensagem fortalece parceria no fechamento?",
+    "options": [
+      "'Agora é com vocês'.",
+      "'Se der problema, nos avisem'.",
+      "'Definimos um comitê conjunto com metas e cadência de acompanhamento'.",
+      "'Fechamos, tchau'.",
+      "'Somos melhores que seus fornecedores'."
+    ],
+    "correctIndex": 2,
+    "explanation": "Unidade prática: comitê conjunto, metas e cadência constroem parceria real."
+  }
+]
